@@ -1,0 +1,11 @@
+# Fichiers système
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Réglages locaux de l'éditeur et de Claude
+.vscode/
+.claude/
+
+# Sauvegardes personnelles du journal (ne jamais les publier)
+journal-trading-sauvegarde-*.json

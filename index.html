@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Journal de trading</title>
+<meta name="description" content="Journal de trading : note tes trades et comprends pourquoi tu gagnes ou tu perds. Forex, indices, métaux, crypto et indices synthétiques Deriv.">
+<meta name="theme-color" content="#1a1a19">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%23256abf'/%3E%3Cpath d='M7 4v3M7 15v5M5 7h4v8H5zM17 4v5M17 17v3M15 9h4v8h-4z' fill='none' stroke='white' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="brand-mark" id="brand-mark"></div>
+      <div class="brand-name">Journal de trading<small>Comprends tes résultats</small></div>
+    </div>
+    <nav class="nav" aria-label="Navigation principale">
+      <button class="nav-btn" type="button" data-view="dashboard"><i data-icon="dashboard"></i><span class="lbl">Tableau de bord</span><span class="lbl-s">Accueil</span></button>
+      <button class="nav-btn" type="button" data-view="trades"><i data-icon="list"></i><span class="lbl">Mes trades</span><span class="lbl-s">Trades</span></button>
+      <button class="nav-btn" type="button" data-view="new"><i data-icon="plus"></i><span class="lbl">Nouveau trade</span><span class="lbl-s">Nouveau</span></button>
+      <button class="nav-btn" type="button" data-view="analysis"><i data-icon="chart"></i><span class="lbl">Analyse</span><span class="lbl-s">Analyse</span></button>
+      <button class="nav-btn" type="button" data-view="import"><i data-icon="upload"></i><span class="lbl">Importer</span><span class="lbl-s">Import</span></button>
+      <button class="nav-btn" type="button" data-view="account"><i data-icon="wallet"></i><span class="lbl">Mon compte</span><span class="lbl-s">Compte</span></button>
+    </nav>
+    <div class="side-foot">
+      <span>Mon compte · USD</span>
+      <strong id="side-balance">—</strong>
+      <span id="side-sub"></span>
+      <button class="link-btn" type="button" id="side-capital"></button>
+    </div>
+  </aside>
+  <main>
+    <div class="inner">
+      <div class="m-head">
+        <div class="brand-mark" id="brand-mark-m"></div>
+        <div class="m-title">Journal de trading<small id="m-balance"></small></div>
+        <button class="icon-only" id="theme-btn-m" type="button"></button>
+      </div>
+      <div class="banner" id="banner" hidden><i data-icon="info"></i><span id="banner-text"></span><button class="link-btn" id="banner-cta" type="button"></button></div>
+      <div class="topbar">
+        <div class="filters" id="filters"></div>
+        <button class="icon-btn theme-btn" id="theme-btn" type="button"></button>
+      </div>
+      <section class="view" id="view-dashboard"></section>
+      <section class="view" id="view-trades"></section>
+      <section class="view" id="view-new"></section>
+      <section class="view" id="view-analysis"></section>
+      <section class="view" id="view-import"></section>
+      <section class="view" id="view-account"></section>
+      <footer class="foot">Tes données restent sur cet appareil, dans ce navigateur. Pense à télécharger une sauvegarde de temps en temps (Mon compte).</footer>
+    </div>
+  </main>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+<div class="drawer-back" id="drawer-back"></div>
+<aside class="drawer" id="drawer" aria-label="Détail du trade" aria-hidden="true" inert></aside>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-back" id="modal" hidden></div>
+<noscript><p style="padding:24px;font-family:sans-serif">Le journal a besoin de JavaScript pour fonctionner.</p></noscript>
+
+<script src="js/catalogue.js" defer></script>
+<script src="js/calculs.js" defer></script>
+<script src="js/stockage.js" defer></script>
+<script src="js/import.js" defer></script>
+<script src="js/exemple.js" defer></script>
+<script src="js/app.js" defer></script>
+</body>
+</html>
