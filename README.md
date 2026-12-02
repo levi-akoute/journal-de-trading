@@ -25,15 +25,13 @@ Le site fonctionne sans serveur et sans inscription : il suffit de l'ouvrir dans
 
 ## L'essayer sur ton ordinateur
 
-Dans PowerShell, place-toi dans le dossier du projet puis lance un petit serveur web local :
+Ouvre le dossier du projet dans l'Explorateur Windows, fais un clic droit dans le dossier → **Ouvrir dans le terminal**, puis lance un petit serveur web local :
 
 ```powershell
-cd "C:\Users\DELL\Downloads\Nouveau dossier\journal-trading"
 python -m http.server 8000
 ```
 
-- `cd` : se déplacer dans le dossier du projet.
-- `python -m http.server 8000` : sert les fichiers du dossier sur le port 8000.
+- `python -m http.server 8000` : sert les fichiers du dossier courant sur le port 8000 (Python doit être installé).
 
 Ouvre ensuite <http://localhost:8000> dans ton navigateur. Pour arrêter le serveur : `Ctrl+C` dans PowerShell.
 
